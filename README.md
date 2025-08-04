@@ -303,15 +303,7 @@ SMOTE+RandomSam:  294 (52.8%) | 263 (47.2%)  →  F1: 0.6953 (+13.2%)
 
 ## 👥 Tác giả
 
-- **Sinh viên**: Trần Hoàng Vĩ, Nguyễn Hoàng Thái Kỳ
+- **Sinh viên**: Trần Hoàng Vĩ
 - **Trường**: Đại học Công nghiệp TP.HCM
 - **Khoa**: Công nghệ Thông tin
 - **Năm**: 2025
-
-## 📄 License
-
-MIT License - Xem file LICENSE để biết chi tiết.
-
----
-
-*🩺 "Sức khỏe là vàng, phòng bệnh hơn chữa bệnh" - Đóng góp nhỏ vào việc phát hiện sớm bệnh tiểu đường*
