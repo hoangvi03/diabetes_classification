@@ -304,6 +304,6 @@ SMOTE+RandomSam:  294 (52.8%) | 263 (47.2%)  →  F1: 0.6953 (+13.2%)
 ## 👥 Tác giả
 
 - **Sinh viên**: Trần Hoàng Vĩ
-- **Trường**: Đại học Công nghiệp TP.HCM
+- **Trường**: Đại học Công Thương TP.HCM
 - **Khoa**: Công nghệ Thông tin
 - **Năm**: 2025
